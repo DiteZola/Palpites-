@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-theme-bg: #0f172a;
+  --color-theme-card: #1e293b;
+  --color-theme-emerald: #10b981;
+  --color-theme-purple: #8b5cf6;
+  --color-theme-text-primary: #f8fafc;
+  --color-theme-text-secondary: #94a3b8;
+  --color-theme-border: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-theme-bg text-theme-text-primary font-sans;
+  }
+}
+
+.glass {
+  @apply bg-theme-bg/80 backdrop-blur-md;
+}
+
+.card-theme {
+  @apply bg-theme-card border border-theme-border rounded-2xl p-5 shadow-sm;
+}
+
+.stat-box {
+  @apply bg-white/[0.03] border border-theme-border p-4 rounded-xl text-center flex flex-col items-center justify-center;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+
